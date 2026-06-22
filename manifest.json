@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "FitGirl Upcoming → YouTube",
+  "version": "1.1.1",
+  "description": "Adds game pictures to the FitGirl 'Upcoming repacks' list. Click a picture to open the most-viewed YouTube video for that game.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://store.steampowered.com/*"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://fitgirl-repacks.site/*"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+/* FitGirl Upcoming -> YouTube : each game becomes a [cover] Name row.
+   All selectors are namespaced with .fgyt- to avoid clashing with the site.
+   Sizing uses !important because the FitGirl theme styles <img> globally
+   (height:auto / max-width:100%) and would otherwise blow the covers up. */
+
+:root {
+  /* Cover height — change this ONE value to resize every cover. */
+  --fgyt-cover-h: 64px;
+}
+
+.fgyt-row {
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  margin: 9px 0;
+}
+
+.fgyt-chip {
+  position: relative;
+  display: inline-block !important;
+  flex: 0 0 auto;
+  height: var(--fgyt-cover-h) !important;
+  width: auto !important;
+  max-width: none !important;
+  border-radius: 5px;
+  overflow: hidden;
+  line-height: 0;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.45);
+  text-decoration: none !important;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+
+.fgyt-chip img {
+  height: var(--fgyt-cover-h) !important;
+  width: auto !important;
+  max-width: none !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+/* small "play" badge so it reads as a video link */
+.fgyt-chip::after {
+  content: '▶';
+  position: absolute;
+  right: 4px;
+  bottom: 3px;
+  font-size: 11px;
+  line-height: 1;
+  color: #fff;
+  padding: 1px 3px;
+  border-radius: 2px;
+  background: rgba(229, 9, 20, 0.9);
+  pointer-events: none;
+}
+
+.fgyt-chip:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+  filter: brightness(1.08);
+}
+
+/* fallback when the game isn't on Steam: a red play glyph that still links */
+.fgyt-chip-empty {
+  width: calc(var(--fgyt-cover-h) * 0.85) !important;
+  height: var(--fgyt-cover-h) !important;
+  line-height: var(--fgyt-cover-h);
+  text-align: center;
+  color: #fff !important;
+  background: #e50914;
+  font-size: 24px;
+}
+
+.fgyt-chip-empty::after {
+  content: none;
+}
+
+.fgyt-chip-empty:hover {
+  filter: brightness(1.1);
+}
