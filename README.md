@@ -1,14 +1,47 @@
 # FitGirl Upcoming → YouTube
 
-A small Chrome/Edge (Manifest V3) browser extension for
-
-fitgirl-repacks.site.
+A small Chrome / Edge (Manifest V3) browser extension for **fitgirl-repacks.site**.
 
 It adds a small clickable game **cover next to each game** in the **Upcoming
-Repacks** post. Click a cover and it opens the **most-viewed YouTube video** for
+Repacks** post. Click a cover and it opens the **most-viewed gameplay video** for
 that game in a new tab.
 
 No API keys, no accounts, no configuration.
+
+## 💡 The story behind it
+
+One day I opened **FitGirl Repacks** to see if anything new had dropped. Nothing
+caught my eye, so I scrolled down to the **Upcoming Repacks** list to check what
+was coming next — but it's just a plain wall of game names.
+
+To actually get a feel for each game I had to copy its title, paste it into
+Google, and dig around for a screenshot or cover… one game at a time. With a long
+list, that gets tedious *fast*.
+
+So I built this extension to do it for me: it drops a **cover image right next to
+every upcoming game**, and clicking that cover jumps straight to the game's
+**most-viewed gameplay video on YouTube**. No more copy → paste → search — just
+scroll and look.
+
+## 🚀 Install it — no Chrome Web Store needed
+
+You don't need the Web Store. You can load it straight into your browser in under
+a minute:
+
+1. **Get the files** — on the [GitHub repo](https://github.com/NexaForgePixel/fitgirl-upcomingRepacks),
+   click the green **`Code` → `Download ZIP`**, then unzip it.
+   *(Or with Git: `git clone https://github.com/NexaForgePixel/fitgirl-upcomingRepacks.git`)*
+2. Open **`chrome://extensions`** (or `edge://extensions`).
+3. Turn on **Developer mode** (toggle, top-right corner).
+4. Click **Load unpacked** and select the unzipped folder — the one that
+   contains **`manifest.json`**.
+5. Open **https://fitgirl-repacks.site** — every
+   upcoming game now has a clickable cover. 🎮
+
+To update later, download the newest version and click the **reload ↻** icon on
+the extension's card.
+
+> Works in any Chromium browser: Chrome, Edge, Brave, Opera.
 
 ## How it works
 
@@ -22,16 +55,6 @@ No API keys, no accounts, no configuration.
    for that game sorted by view count (`&sp=CAMSAhAB`) — so the first result is
    effectively the most-viewed video. Games not on Steam get a small red ▶
    button that still links to YouTube.
-
-## Install (load unpacked)
-
-1. Open `chrome://extensions` (or `edge://extensions`).
-2. Turn on **Developer mode** (top-right).
-3. Click **Load unpacked** and select this `fit girl` folder.
-4. Visit https://fitgirl-repacks.site/ — the Upcoming repacks list now shows
-   covers.
-
-To update after editing files, click the **reload** icon on the extension card.
 
 ## Project layout
 
@@ -70,3 +93,13 @@ tools/gen-icons.cjs  Regenerates the icons (node tools/gen-icons.cjs)
 
 The extension only talks to `store.steampowered.com` (to find cover images) and
 to the FitGirl page it's injected into. Nothing else is collected or sent.
+
+## ⭐ Like the idea?
+
+If this saved you some time, a little support means a lot:
+
+- ⭐ **Star this repo** — it genuinely helps and pushes me to keep improving it.
+- 👤 **Follow me on GitHub → [@NexaForgePixel](https://github.com/NexaForgePixel)**
+  for more small projects like this one.
+
+Got a feature idea or hit a bug? **Open an issue** — I'd love the feedback.
