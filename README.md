@@ -1,7 +1,8 @@
 # FitGirl Upcoming → YouTube
 
 A small Chrome/Edge (Manifest V3) browser extension for
-[fitgirl-repacks.site](https://fitgirl-repacks.site/).
+
+fitgirl-repacks.site.
 
 It adds a small clickable game **cover next to each game** in the **Upcoming
 Repacks** post. Click a cover and it opens the **most-viewed YouTube video** for
