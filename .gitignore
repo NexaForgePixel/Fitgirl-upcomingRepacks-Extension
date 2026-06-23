@@ -1,0 +1,25 @@
+# Dependencies (none are committed; this is just hygiene)
+node_modules/
+
+# Packaged / signed extension artifacts — never commit the private key
+*.zip
+*.crx
+*.pem
+
+# Local Claude Code memory & config (not for publishing)
+.claude/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*

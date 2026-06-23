@@ -8,6 +8,13 @@ that game in a new tab.
 
 No API keys, no accounts, no configuration.
 
+<p align="center">
+  <img src="docs/screenshot.png"
+       alt="The Upcoming Repacks list with a Steam cover next to each game; clicking a cover opens its most-viewed gameplay video on YouTube"
+       width="520">
+</p>
+<p align="center"><sub>Every upcoming game gets a cover — click it for the most-viewed gameplay video.</sub></p>
+
 ## 💡 The story behind it
 
 One day I opened **FitGirl Repacks** to see if anything new had dropped. Nothing
@@ -35,7 +42,7 @@ a minute:
 3. Turn on **Developer mode** (toggle, top-right corner).
 4. Click **Load unpacked** and select the unzipped folder — the one that
    contains **`manifest.json`**.
-5. Open **https://fitgirl-repacks.site** — every
+5. Open **fitgirl-repacks.site** — every
    upcoming game now has a clickable cover. 🎮
 
 To update later, download the newest version and click the **reload ↻** icon on
@@ -103,3 +110,7 @@ If this saved you some time, a little support means a lot:
   for more small projects like this one.
 
 Got a feature idea or hit a bug? **Open an issue** — I'd love the feedback.
+
+## License
+
+[MIT](LICENSE) © NexaForgePixel
